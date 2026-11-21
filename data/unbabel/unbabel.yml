@@ -1,0 +1,13 @@
+name: "Unbabel"
+description: "Unbabel is an AI translation platform that combines machine translation with human editing for enterprise localization. It provides API integration for customer support, content, and product teams. The service operates on a paid subscription model."
+source_url: "https://unbabel.com/"
+category: "AI Translation & Localization"
+tags:
+  - "ai-powered"
+  - "api"
+  - "paid"
+  - "enterprise"
+  - "human-in-the-loop"
+icon_url: "https://icons.duckduckgo.com/ip3/unbabel.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://unbabel.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

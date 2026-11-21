@@ -1,0 +1,13 @@
+name: "Weglot"
+description: "Weglot is a website translation and localization service that detects and translates content automatically. It offers a visual editor for in-context changes and integrates with major CMS and e-commerce platforms. Plans include a free tier and paid subscriptions based on word count and languages."
+source_url: "https://weglot.com/"
+category: "In-Context Editing"
+tags:
+  - "cloud"
+  - "freemium"
+  - "website-translation"
+  - "cms"
+  - "visual-editor"
+icon_url: "https://icons.duckduckgo.com/ip3/weglot.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://weglot.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

@@ -1,0 +1,13 @@
+name: "Pontoon"
+description: "Pontoon is Mozilla's open-source translation management system for web and desktop applications. It supports in-context localization and integrates with version control systems. The platform can be self-hosted and is free to use."
+source_url: "https://pontoon.mozilla.org/"
+category: "Open-Source TMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "in-context"
+  - "mozilla"
+icon_url: "https://icons.duckduckgo.com/ip3/pontoon.mozilla.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://pontoon.mozilla.org/>\n- Repository: <https://github.com/mozilla/pontoon>\n\nLicense: MPL-2.0.\n"
+updated_at: "2026-11-21 02:02"

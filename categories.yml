@@ -1,0 +1,12 @@
+- id: translation-management-systems
+  name: "Translation Management Systems"
+- id: open-source-tms
+  name: "Open-Source TMS"
+- id: i18n-libraries
+  name: "i18n Libraries"
+- id: ai-translation-and-localization
+  name: "AI Translation & Localization"
+- id: in-context-editing
+  name: "In-Context Editing"
+- id: continuous-localization
+  name: "Continuous Localization"

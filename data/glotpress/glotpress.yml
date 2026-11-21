@@ -1,0 +1,13 @@
+name: "GlotPress"
+description: "GlotPress is an open-source, web-based translation management system built as a WordPress plugin. It enables collaborative translation of software and content projects with user roles and permissions. The software is self-hosted and released under an open-source license."
+source_url: "https://glotpress.org/"
+category: "Open-Source TMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "wordpress"
+  - "free-plan"
+  - "web-based"
+icon_url: "https://icons.duckduckgo.com/ip3/glotpress.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://glotpress.org/>\n- Repository: <https://github.com/GlotPress/GlotPress>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-11-21 02:02"

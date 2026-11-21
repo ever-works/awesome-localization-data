@@ -1,0 +1,13 @@
+name: "Crowdin"
+description: "Crowdin is a cloud-based translation management system for software teams and content creators. It supports automated localization workflows, over-the-air updates, and integrations with major code repositories and design tools. Pricing includes a free plan for open-source and small projects, with paid tiers for businesses."
+source_url: "https://crowdin.com/"
+category: "Translation Management Systems"
+tags:
+  - "cloud"
+  - "api"
+  - "freemium"
+  - "continuous-localization"
+  - "integrations"
+icon_url: "https://icons.duckduckgo.com/ip3/crowdin.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://crowdin.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

@@ -1,0 +1,13 @@
+name: "FormatJS"
+description: "FormatJS is a modular collection of JavaScript libraries for internationalization and formatting. It includes React components for dates, numbers, pluralization, and translation. The project is open source and free to use."
+source_url: "https://formatjs.io/"
+category: "i18n Libraries"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "javascript"
+  - "react"
+  - "formatting"
+icon_url: "https://icons.duckduckgo.com/ip3/formatjs.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://formatjs.io/>\n- Repository: <https://github.com/formatjs/formatjs>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 02:02"

@@ -1,0 +1,13 @@
+name: "POEditor"
+description: "POEditor is a web-based translation management system for software localization and collaborative translation. It supports multiple file formats, API access, and automatic translation via machine engines. A free plan is available for small projects, with paid plans for larger teams."
+source_url: "https://poeditor.com/"
+category: "Translation Management Systems"
+tags:
+  - "cloud"
+  - "api"
+  - "freemium"
+  - "collaborative-translation"
+  - "file-formats"
+icon_url: "https://icons.duckduckgo.com/ip3/poeditor.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://poeditor.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

@@ -1,0 +1,13 @@
+name: "DeepL"
+description: "DeepL is an AI-powered translation service offering text and document translation via API and web interface. It supports dozens of languages and provides glossaries and data privacy controls. Pricing includes a free tier and paid Pro and API plans."
+source_url: "https://www.deepl.com/"
+category: "AI Translation & Localization"
+tags:
+  - "ai-powered"
+  - "api"
+  - "freemium"
+  - "paid"
+  - "document-translation"
+icon_url: "https://icons.duckduckgo.com/ip3/www.deepl.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.deepl.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

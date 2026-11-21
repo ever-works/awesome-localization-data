@@ -1,0 +1,13 @@
+name: "i18next"
+description: "i18next is an internationalization framework for JavaScript applications. It provides translation interpolation, pluralization, and lazy loading for web and mobile apps. The library is open source and free to use, with paid professional services available separately."
+source_url: "https://www.i18next.com/"
+category: "i18n Libraries"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "javascript"
+  - "react"
+  - "vue"
+icon_url: "https://icons.duckduckgo.com/ip3/www.i18next.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.i18next.com/>\n- Repository: <https://github.com/i18next/i18next>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 02:02"

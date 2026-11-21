@@ -1,0 +1,13 @@
+name: "inlang"
+description: "inlang is an open-source localization ecosystem for software projects, built around a git-based workflow. It includes tools for in-context editing, machine translation, and integration with code repositories. The project is free to use and self-hostable."
+source_url: "https://inlang.com/"
+category: "i18n Libraries"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "git-based"
+  - "in-context"
+icon_url: "https://icons.duckduckgo.com/ip3/inlang.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://inlang.com/>\n- Repository: <https://github.com/inlang/inlang>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 02:02"

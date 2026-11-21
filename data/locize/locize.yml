@@ -1,0 +1,13 @@
+name: "Locize"
+description: "Locize is an i18n translation management service designed for continuous localization workflows. It provides an in-context editor, over-the-air translations, and SDKs for frameworks like i18next. Locize offers a free tier and paid plans based on usage."
+source_url: "https://locize.com/"
+category: "In-Context Editing"
+tags:
+  - "cloud"
+  - "api"
+  - "freemium"
+  - "i18next"
+  - "over-the-air"
+icon_url: "https://icons.duckduckgo.com/ip3/locize.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://locize.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

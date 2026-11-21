@@ -1,0 +1,13 @@
+name: "Applanga"
+description: "Applanga is a continuous localization platform for mobile apps and games. It enables over-the-air updates, screenshot automation, and integration with development workflows. The service offers a free plan for small projects and paid plans for production apps."
+source_url: "https://applanga.com/"
+category: "Continuous Localization"
+tags:
+  - "cloud"
+  - "freemium"
+  - "mobile"
+  - "over-the-air"
+  - "sdk"
+icon_url: "https://icons.duckduckgo.com/ip3/applanga.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://applanga.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

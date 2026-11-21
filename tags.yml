@@ -1,0 +1,86 @@
+- id: cloud
+  name: "Cloud"
+- id: api
+  name: "API"
+- id: freemium
+  name: "Freemium"
+- id: continuous-localization
+  name: "Continuous Localization"
+- id: integrations
+  name: "Integrations"
+- id: mobile-sdk
+  name: "Mobile SDK"
+- id: figma
+  name: "Figma"
+- id: paid
+  name: "Paid"
+- id: enterprise
+  name: "Enterprise"
+- id: workflow-automation
+  name: "Workflow Automation"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: in-context
+  name: "In-Context"
+- id: free-plan
+  name: "Free Plan"
+- id: version-control
+  name: "Version Control"
+- id: open-source-program
+  name: "Open Source Program"
+- id: translation-services
+  name: "Translation Services"
+- id: i18next
+  name: "i18next"
+- id: over-the-air
+  name: "Over-the-Air"
+- id: git-based
+  name: "Git-Based"
+- id: collaborative-translation
+  name: "Collaborative Translation"
+- id: file-formats
+  name: "File Formats"
+- id: cli
+  name: "CLI"
+- id: style-guides
+  name: "Style Guides"
+- id: translation-memory
+  name: "Translation Memory"
+- id: marketplace
+  name: "Marketplace"
+- id: terminology
+  name: "Terminology"
+- id: desktop
+  name: "Desktop"
+- id: mozilla
+  name: "Mozilla"
+- id: wordpress
+  name: "WordPress"
+- id: web-based
+  name: "Web-Based"
+- id: javascript
+  name: "JavaScript"
+- id: react
+  name: "React"
+- id: vue
+  name: "Vue"
+- id: formatting
+  name: "Formatting"
+- id: website-translation
+  name: "Website Translation"
+- id: cms
+  name: "CMS"
+- id: visual-editor
+  name: "Visual Editor"
+- id: mobile
+  name: "Mobile"
+- id: sdk
+  name: "SDK"
+- id: ai-powered
+  name: "AI-Powered"
+- id: document-translation
+  name: "Document Translation"
+- id: human-in-the-loop
+  name: "Human-in-the-Loop"

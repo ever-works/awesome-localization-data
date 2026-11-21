@@ -1,0 +1,13 @@
+name: "Localazy"
+description: "Localazy is a continuous localization platform for apps and websites, emphasizing community and professional translations. It offers over-the-air updates, CLI tools, and integrations with GitHub and Figma. The service has a free tier and paid plans for scaling teams."
+source_url: "https://localazy.com/"
+category: "Translation Management Systems"
+tags:
+  - "cloud"
+  - "api"
+  - "freemium"
+  - "continuous-localization"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/localazy.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://localazy.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"

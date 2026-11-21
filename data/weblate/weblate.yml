@@ -1,0 +1,13 @@
+name: "Weblate"
+description: "Weblate is a web-based translation management system with version control integration and support for many file formats. It can be self-hosted or used as a cloud service, and is widely used by open-source projects. The core software is free and open source, with paid hosting available."
+source_url: "https://weblate.org/"
+category: "Open-Source TMS"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+  - "version-control"
+icon_url: "https://icons.duckduckgo.com/ip3/weblate.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://weblate.org/>\n- Repository: <https://github.com/WeblateOrg/weblate>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-11-21 02:02"

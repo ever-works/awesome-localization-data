@@ -1,0 +1,13 @@
+name: "Smartling"
+description: "Smartling is an enterprise-grade translation management system for global content delivery. It combines translation automation, professional linguist services, and connectors for websites, apps, and documents. Pricing is subscription-based and aimed at large organizations."
+source_url: "https://www.smartling.com/"
+category: "Translation Management Systems"
+tags:
+  - "cloud"
+  - "api"
+  - "enterprise"
+  - "paid"
+  - "translation-services"
+icon_url: "https://icons.duckduckgo.com/ip3/www.smartling.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.smartling.com/>\n\nLicense: Proprietary.\n"
+updated_at: "2026-11-21 02:02"
