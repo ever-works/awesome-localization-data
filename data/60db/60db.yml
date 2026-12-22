@@ -1,0 +1,11 @@
+name: "60db"
+description: "AI voice platform that dubs audio and video in 30 languages, with speech that can match the original speaker's tone, and offers text to speech, speech to text and voice cloning through an API."
+source_url: "https://60db.ai/"
+category: "AI Translation & Localization"
+tags:
+  - "ai-powered"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/60db.ai.ico"
+markdown: "## Overview\n\n60db is an AI voice platform for developers. For localization it dubs media in 30 languages, matching the original speaker's tone, and translates speech live for meetings and announcements. Text to speech covers 30 languages with a library of about 250 voices, and speech to text covers 40+ languages, live or from files. It also offers voice cloning, voice agents and phone numbers. There is a REST and WebSocket API and a hosted MCP server.\n\n## Pricing\n\nFreemium. A free plan includes 3,000 credits a month; paid plans start at $6 per month.\n\n## Links\n\n- Website: <https://60db.ai/>\n- Docs: <https://docs.60db.ai/>\n"
+updated_at: "2026-12-22 11:49"
